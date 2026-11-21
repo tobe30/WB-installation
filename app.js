@@ -1,26 +1,53 @@
-const properties=[
- {title:'4 Bedroom Detached Duplex',location:'Sample District, Demo City',price:'₦185,000,000',numeric:185,type:'Duplex',status:'FOR SALE',beds:'4 beds',baths:'5 baths',size:'420 sqm',image:'https://images.nigeriapropertycentre.com/properties/images/3216700/06921da41444bc-luxury-5-bedroom-smart-home-with-swimming-pool-and-bq-detached-duplexes-for-sale-lekki-lagos.jpeg',slug:'sample-4bed-duplex'},
- {title:'3 Bedroom Serviced Apartment',location:'Central Sample, Demo City',price:'₦12,000,000',numeric:12,type:'Apartment',status:'FOR RENT',period:'/ yr',beds:'3 beds',baths:'3 baths',size:'210 sqm',image:'https://images.nigeriapropertycentre.com/properties/images/3326315/06983223c2e0e6-neatly-built-3bedroom-apartment-with-bqpoolgym-in-ikoyi-for-rent-ikoyi-lagos.jpeg',slug:'sample-3bed-apartment'},
- {title:'4 Bedroom Terrace with BQ',location:'Garden Quarter, Demo City',price:'₦96,500,000',numeric:96.5,type:'Terrace',status:'FOR SALE',beds:'4 beds',baths:'4 baths',size:'260 sqm',image:'https://www.superiteafrica.com/uploads/property_image/IMG-20250702-WA0213.jpg',slug:'sample-terrace'},
- {title:'5 Bedroom Family Home',location:'North Sample, Demo City',price:'₦210,000,000',numeric:210,type:'Detached House',status:'FOR SALE',beds:'5 beds',baths:'6 baths',size:'650 sqm',image:'https://images.nigeriapropertycentre.com/properties/images/2985476/0687ac026dee98-on-1200sqm-land-6-bedroom-mansion-plus-study2-units-of-1-bedroom-bq-detached-duplexes-for-sale-gra-ikeja-lagos.jpg',slug:'sample-family-home'},
- {title:'2 Bedroom Starter Flat',location:'Riverside Sample, Demo City',price:'₦4,200,000',numeric:4.2,type:'Flat',status:'FOR RENT',period:'/ yr',beds:'2 beds',baths:'2 baths',size:'95 sqm',image:'https://www.nairaland.com/attachments/13879261_2159148043448158738936644075895798052442500n_jpgdb4c45fa7d57bc332b489f2d643a13f6',slug:'sample-2bed-flat'},
- {title:'600 sqm Serviced Land',location:'East Sample, Demo City',price:'₦18,000,000',numeric:18,type:'Land',status:'INVESTMENT',beds:'600 sqm',baths:'Serviced',size:'Sample title',image:'https://images.nigeriapropertycentre.com/properties/images/3384605/069b1ef65408a4-own-a-verified-property-in-epe-own-for-building-now-or-landbanking-residential-land-for-sale-epe-lagos.jpg',slug:'sample-serviced-land'}
-];
-const videos=[
- {title:'Inside a ₦185m sample duplex',subtitle:'Sample walkthrough · 8 min',image:'https://images.nigeriapropertycentre.com/properties/images/3216700/06921da41444bc-luxury-5-bedroom-smart-home-with-swimming-pool-and-bq-detached-duplexes-for-sale-lekki-lagos.jpeg'},
- {title:'A look at sample serviced land',subtitle:'Sample overview · 6 min',image:'https://images.nigeriapropertycentre.com/properties/images/3384605/069b1ef65408a4-own-a-verified-property-in-epe-own-for-building-now-or-landbanking-residential-land-for-sale-epe-lagos.jpg'},
- {title:'Tour a sample apartment',subtitle:'Sample tour · 5 min',image:'https://images.nigeriapropertycentre.com/properties/images/3326315/06983223c2e0e6-neatly-built-3bedroom-apartment-with-bqpoolgym-in-ikoyi-for-rent-ikoyi-lagos.jpeg'}
-];
-const grid=document.getElementById('propertyGrid');
-function card(p){return `<div class="col-md-6 col-lg-4"><article class="property-card" role="button" tabindex="0" data-slug="${p.slug}" aria-label="View ${p.title}"><div class="property-image"><img src="${p.image}" alt="${p.title} in ${p.location}" loading="lazy"><span class="status-badge">${p.status}</span><button class="favorite" type="button" aria-label="Save ${p.title}" onclick="event.stopPropagation();this.classList.toggle('saved');this.textContent=this.classList.contains('saved')?'♥':'♡'">♡</button></div><div class="property-info"><h3>${p.title}</h3><p class="property-location">⌖ &nbsp;${p.location}</p><p class="property-price">${p.price} <small>${p.period||''}</small></p><div class="property-meta"><span>▱ ${p.beds}</span><span>♧ ${p.baths}</span><span>⌗ ${p.size}</span></div></div></article></div>`}
-function render(list){grid.innerHTML=list.map(card).join('');document.getElementById('listingCount').textContent=`${list.length} ${list.length===1?'listing':'listings'}`;document.getElementById('noResults').classList.toggle('d-none',list.length>0);}
-render(properties);
-document.getElementById('videoGrid').innerHTML=videos.map(v=>`<div class="col-md-6 col-lg-4"><article class="video-card"><div class="video-thumb"><img src="${v.image}" alt="${v.title}" loading="lazy"><span class="video-play" aria-hidden="true">▶</span></div><div class="video-info"><h3>${v.title}</h3><p>${v.subtitle}</p></div></article></div>`).join('');
-document.getElementById('propertySearch').addEventListener('submit',e=>{e.preventDefault();const location=document.getElementById('locationInput').value.trim().toLowerCase(),price=document.getElementById('priceInput').value,type=document.getElementById('typeInput').value;const filtered=properties.filter(p=>(!location||p.location.toLowerCase().includes(location)||p.title.toLowerCase().includes(location))&&(!type||p.type===type)&&(!price||(price==='under20'&&p.numeric<20)||(price==='20to100'&&p.numeric>=20&&p.numeric<=100)||(price==='over100'&&p.numeric>100)));render(filtered);document.getElementById('listings').scrollIntoView({behavior:'smooth'});});
-const nav=document.getElementById('navPopover'),menu=document.querySelector('.menu-toggle');menu.addEventListener('click',()=>{const visible=nav.classList.toggle('show');menu.setAttribute('aria-expanded',visible)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('show');menu.setAttribute('aria-expanded','false')}));document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target)){nav.classList.remove('show');menu.setAttribute('aria-expanded','false')}});
-const modalEl=document.getElementById('propertyModal'),modal=window.bootstrap?new bootstrap.Modal(modalEl):null;
-function showProperty(slug){const p=properties.find(item=>item.slug===slug);if(!p||!modal)return;document.getElementById('modalImage').src=p.image;document.getElementById('modalImage').alt=p.title;document.getElementById('modalStatus').textContent=p.status;document.getElementById('modalTitle').textContent=p.title;document.getElementById('modalLocation').textContent=`⌖  ${p.location}`;document.getElementById('modalPrice').textContent=`${p.price} ${p.period||''}`;document.getElementById('modalDetails').textContent=`${p.beds} · ${p.baths} · ${p.size}. Sample listing for demonstration. Contact Favorite Realty for details.`;document.getElementById('modalWhatsapp').textContent='Email Favorite Realty about this property';document.getElementById('modalWhatsapp').href=`mailto:hello@example.com?subject=${encodeURIComponent(`Property enquiry: ${p.title}`)}`;modal.show()}
-grid.addEventListener('click',e=>{const c=e.target.closest('.property-card');if(c&&!e.target.closest('.favorite'))showProperty(c.dataset.slug)});grid.addEventListener('keydown',e=>{const c=e.target.closest('.property-card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showProperty(c.dataset.slug)}});
+(() => {
+  const menuButton = document.querySelector('.menu-toggle');
+  const mainNav = document.querySelector('#main-nav');
 
-
+  if (menuButton && mainNav) {
+    menuButton.addEventListener('click', () => {
+      const expanded = mainNav.classList.toggle('show');
+      menuButton.setAttribute('aria-expanded', String(expanded));
+      menuButton.setAttribute('aria-label', expanded ? 'Close menu' : 'Open menu');
+    });
+    mainNav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+      mainNav.classList.remove('show');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', 'Open menu');
+    }));
+    document.addEventListener('click', (event) => {
+      if (!mainNav.contains(event.target) && !menuButton.contains(event.target)) {
+        mainNav.classList.remove('show');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Open menu');
+      }
+    });
+  }
 
+  document.querySelectorAll('.accordion-button').forEach((button) => {
+    button.addEventListener('click', () => {
+      const panel = button.closest('.accordion-item').querySelector('.accordion-collapse');
+      const willOpen = !panel.classList.contains('show');
+      document.querySelectorAll('.accordion-item').forEach((item) => {
+        item.querySelector('.accordion-button').classList.add('collapsed');
+        item.querySelector('.accordion-button').setAttribute('aria-expanded', 'false');
+        item.querySelector('.accordion-collapse').classList.remove('show');
+      });
+      if (willOpen) {
+        button.classList.remove('collapsed');
+        button.setAttribute('aria-expanded', 'true');
+        panel.classList.add('show');
+      }
+    });
+  });
+
+  const form = document.querySelector('#quoteForm');
+  if (form) form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const feedback = document.querySelector('#formFeedback');
+    if (feedback) {
+      feedback.textContent = 'Your request is ready. Connect this form to the client’s preferred phone or email service to send it.';
+    }
+  });
+
+  const year = document.querySelector('#year');
+  if (year) year.textContent = new Date().getFullYear();
+})();

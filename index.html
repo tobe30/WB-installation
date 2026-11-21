@@ -3,109 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Find homes, rentals and land with Favorite Realty — built on trust, backed by excellence.">
-  <meta name="theme-color" content="#b99745">
-  <title>Favorite Realty — Homes, Land & Rentals</title>
-  <link rel="icon" type="image/jpeg" href="assets/favorite-realty-logo.jpg">
-  <link rel="apple-touch-icon" href="assets/favorite-realty-logo.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="W. B Electric & Installation provides electrical installation and upgrades, maintenance and diagnostics, repairs, and emergency callouts.">
+  <meta name="theme-color" content="#142a34">
+  <link rel="icon" type="image/png" href="assets/wb-electric-installation-logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="W. B Electric &amp; Installation | Electrical Services">
+  <meta property="og:description" content="Electrical installation and upgrades, maintenance and diagnostics, repairs, and emergency callouts.">
+  <meta property="og:image" content="assets/wb-electric-installation-logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="W. B Electric &amp; Installation | Electrical Services">
+  <meta name="twitter:description" content="Electrical installation and upgrades, maintenance and diagnostics, repairs, and emergency callouts.">
+  <meta name="twitter:image" content="assets/wb-electric-installation-logo.png">
+  <title>W. B Electric &amp; Installation | Electrical Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand-overrides.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="navbar container-fluid px-3 px-lg-4">
-      <a class="brand d-flex align-items-center gap-3 text-decoration-none" href="#top" aria-label="Favorite Realty home">
-        <span class="brand-mark"><img src="assets/favorite-realty-logo.jpg" alt="Favorite Realty logo"></span>
-        <span><strong>Favorite Realty</strong><small>BUILT ON TRUST · BACKED BY EXCELLENCE</small></span>
-      </a>
-      <div class="primary-nav d-none d-lg-flex" aria-label="Main navigation"><a href="#top">Home</a><a href="#listings">Listings</a><a href="#videos">Videos</a><a href="#about">About</a><a href="#contact">Contact</a></div>
-      <div class="header-actions d-flex align-items-center gap-3">
-        <a class="btn btn-primary d-none d-sm-inline-flex" href="#contact">Contact Favorite Realty</a>
-        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      </div>
-      <div class="nav-popover" id="navPopover">
-        <a href="#listings">Listings</a><a href="#videos">Video walkthroughs</a><a href="#about">About Favorite Realty</a><a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="#top" aria-label="W. B Electric and Installation home"><img class="brand-logo" src="assets/wb-electric-installation-horizontal.png" alt="W. B Electric &amp; Installation"></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#systems">Systems</a><a href="#about">About Us</a><a href="#installations">Recent Work</a><a href="#faq">FAQs</a><a class="nav-quote" href="#contact">Request Service <span>→</span></a></nav>
+  </div></header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-shade"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow light">HOMES · SALES · RENTALS · LAND</p>
-          <h1>Find your next property,<br class="d-none d-lg-block"> effortlessly.</h1>
-          <p class="hero-tagline">Develop · Buy · Sell · Invest.</p>
-          <p class="hero-description">Find a place to call your own with Favorite Realty. We make every step of your property search clear, simple and built on trust.</p>
-        </div>
-        <form class="search-panel" id="propertySearch">
-          <label class="search-location"><span class="pin-icon">⌖</span><input type="search" id="locationInput" placeholder="Location e.g. Sample District" aria-label="Location"></label>
-          <select id="priceInput" aria-label="Price range"><option value="">Any price</option><option value="under20">Under ₦20m</option><option value="20to100">₦20m – ₦100m</option><option value="over100">₦100m+</option></select>
-          <select id="typeInput" aria-label="Property type"><option value="">Any type</option><option value="Duplex">Duplex</option><option value="Apartment">Apartment</option><option value="Terrace">Terrace</option><option value="Detached House">Detached House</option><option value="Flat">Flat</option><option value="Land">Land</option></select>
-          <button class="btn btn-primary search-submit" type="submit"><span aria-hidden="true">⌕</span> Search</button>
-        </form>
+  <main>
+    <section class="hero" id="top"><div class="hero-photo"></div><div class="hero-overlay"></div><div class="container hero-inner"><div class="hero-content">
+      <p class="eyebrow"><span></span> ELECTRICAL INSTALLATION · MAINTENANCE · REPAIRS</p>
+      <h1>Reliable Electrical Work.<br>Done Right.</h1>
+      <p class="hero-description">W. B Electric &amp; Installation provides dependable electrical services for homes, businesses and facilities—from new installations and upgrades to diagnostics, repairs and emergency callouts.</p>
+      <div class="hero-buttons"><a class="button button-yellow" href="#contact">Request a Service <span class="button-icon">→</span></a><a class="button button-outline" href="#services">Explore Services</a></div>
+    </div></div><a class="hero-scroll" href="#services">SCROLL TO EXPLORE <span>↓</span></a></section>
+
+    <div class="brand-strip"><div class="container strip-inner"><span>ELECTRICAL SERVICES FOR</span><b>HOMES</b><i></i><b>BUSINESSES</b><i></i><b>INDUSTRY</b><i></i><b>POWER SYSTEMS</b></div></div>
+
+    <section class="section why-section" id="about"><div class="container"><div class="row align-items-center g-5"><div class="col-lg-6"><div class="why-photo"><img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Electrician carrying out electrical work"></div></div><div class="col-lg-6 why-copy"><p class="eyebrow dark"><span></span> WHY W. B ELECTRIC &amp; INSTALLATION</p><h2>Practical Support for Essential Systems</h2><ul class="why-list"><li><span>✓</span><div><b>Installation &amp; upgrades</b><small>Electrical wiring, panels, circuits, lighting, surge protection and power equipment.</small></div></li><li><span>✓</span><div><b>Maintenance &amp; diagnostics</b><small>Scheduled inspections, system testing and fault finding for networks, UPS units and generators.</small></div></li><li><span>✓</span><div><b>Repairs &amp; callouts</b><small>Outage troubleshooting, damaged-circuit rewiring and equipment breakdown response.</small></div></li></ul><a class="button button-yellow" href="#contact">Request Service <span class="button-icon">→</span></a></div></div></div></section>
+
+    <section class="section recent-work-section" id="installations"><div class="container"><div class="section-heading"><p class="eyebrow"><span></span> RECENT WORK</p><h2>Our Installations</h2><p>Real projects, real equipment, finished properly — from single inverters in home corridors to full inverter rooms and rooftop arrays.</p></div><div class="row g-3 gallery-grid">
+      <div class="col-md-4"><div class="gallery-column"><figure class="work-photo"><img src="assets/913804053_1173645735013253_7376303354434134220_n.webp" alt="Hybrid inverter and backup power system"><figcaption>Hybrid inverter &amp; backup power</figcaption></figure><figure class="work-photo"><img src="assets/913950341_1689579466078227_3173033045056212953_n.webp" alt="Inverter and battery installation in a utility room"><figcaption>Inverter &amp; battery installation</figcaption></figure></div></div>
+      <div class="col-md-4"><div class="gallery-column"><figure class="work-photo"><img src="assets/916072661_1438455231688296_5813531412174864203_n.webp" alt="Rooftop solar panel array"><figcaption>Rooftop solar panel array</figcaption></figure><figure class="work-photo"><img src="assets/914197201_1679668273795962_4762739734499368495_n.webp" alt="Inverter wiring and protection components"><figcaption>Inverter wiring &amp; protection</figcaption></figure></div></div>
+      <div class="col-md-4"><div class="gallery-column"><figure class="work-photo"><img src="assets/915035670_1720382722842213_7205472390206044062_n.webp" alt="Commercial electrical distribution panel"><figcaption>Commercial electrical panel</figcaption></figure><figure class="work-photo"><img src="assets/913991716_1777433716700703_2238866961950657632_n.webp" alt="Electrical panel with test meter"><figcaption>Panel testing &amp; commissioning</figcaption></figure></div></div>
+    </div></div></section>
+
+    <section class="section what-we-do-section" id="services"><div class="container"><div class="section-heading"><p class="eyebrow dark"><span></span> WHAT WE DO</p><h2>Electrical Services</h2><p>Installation, maintenance, diagnostics and repairs for electrical systems, backup power and equipment.</p></div>
+      <div class="row g-3 what-we-do-grid">
+        <div class="col-6 col-lg-3"><article class="equipment-card what-we-do-card"><img src="assets/911662373_1172159568479587_4320735146032048402_n.webp" alt="Electrical panel with circuit breakers and protection"><div><span>INSTALL &amp; UPGRADE</span><h3>Installation &amp; Upgrades</h3><p>Wiring, panels, circuit breakers, lighting, surge protection and electrical upgrades.</p></div></article></div>
+        <div class="col-6 col-lg-3"><article class="equipment-card what-we-do-card"><img src="assets/913991716_1777433716700703_2238866961950657632_n.webp" alt="Electrical panel inspected with a test meter"><div><span>MAINTENANCE</span><h3>Maintenance &amp; Diagnostics</h3><p>Scheduled inspections, fault finding, system tests and servicing for networks, UPS units and generators.</p></div></article></div>
+        <div class="col-6 col-lg-3"><article class="equipment-card what-we-do-card"><img src="assets/916072661_1438455231688296_5813531412174864203_n.webp" alt="Solar panels installed on a rooftop"><div><span>ENERGY SYSTEMS</span><h3>Solar &amp; Backup Power</h3><p>Solar, backup power, EV charging and equipment for commercial and industrial sites.</p></div></article></div>
+        <div class="col-6 col-lg-3"><article class="equipment-card what-we-do-card"><img src="assets/914197201_1679668273795962_4762739734499368495_n.webp" alt="Inverter wiring and electrical components"><div><span>REPAIRS &amp; SUPPORT</span><h3>Repairs &amp; Emergency Callouts</h3><p>Outage troubleshooting, damaged-circuit rewiring and emergency equipment breakdown response.</p></div></article></div>
       </div>
-    </section>
+    </div></section>
 
-    <section class="listings-section section-space" id="listings">
-      <div class="container">
-        <div class="section-heading d-flex justify-content-between align-items-end mb-4">
-          <div><p class="eyebrow">FEATURED</p><h2>Available properties</h2></div>
-          <span class="listing-count" id="listingCount">6 listings</span>
-        </div>
-        <p class="sample-listing-note">Sample listings and prices for demonstration only.</p>
-        <div class="row g-4" id="propertyGrid"></div>
-        <p class="no-results d-none" id="noResults">No properties match those filters. Try another location or price range.</p>
+    <section class="section work-section" id="systems"><div class="container"><div class="section-heading"><p class="eyebrow dark"><span></span> SYSTEMS WE SUPPORT</p><h2>Power for Your Property and Operations</h2><p>Electrical networks, backup systems and equipment all need careful installation, inspection and repair.</p></div>
+      <div class="row g-3 gallery-grid">
+        <div class="col-md-4"><figure class="work-photo"><img src="assets/916294104_1700669904964868_4830409881643357232_n.webp" alt="Electrical distribution panel"><figcaption>Building electrical networks</figcaption></figure></div>
+        <div class="col-md-4"><figure class="work-photo"><img src="assets/916072661_1438455231688296_5813531412174864203_n.webp" alt="Rooftop solar panels"><figcaption>Solar &amp; backup power</figcaption></figure></div>
+        <div class="col-md-4"><figure class="work-photo"><img src="assets/915035670_1720382722842213_7205472390206044062_n.webp" alt="Commercial electrical distribution equipment"><figcaption>Commercial &amp; industrial equipment</figcaption></figure></div>
       </div>
-    </section>
+    </div></section>
 
-    <section class="about-section section-space" id="about">
-      <div class="container"><div class="row align-items-center g-5">
-        <div class="col-lg-6"><div class="about-photo-wrap"><img src="assets/favorite-realty-team.jpeg" alt="Favorite Realty representative at a property development" class="about-photo"><div class="photo-note"><span class="note-dot"></span> SAMPLE HOMES, CLEAR DETAILS</div></div></div>
-        <div class="col-lg-6 about-copy"><p class="eyebrow">WHO WE ARE</p><h2>Find a home with a team built on trust.</h2><p>Favorite Realty helps people find homes, rentals and land with confidence. Our sample listings and details show how your property search could work, with clear information and personal support at every step.</p><p>We believe a great property decision starts with honest details and a team that puts your needs first.</p>
-          <div class="stats-row"><div><strong>Homes</strong><span>Thoughtfully found</span></div><div><strong>Land</strong><span>Options to explore</span></div><div><strong>Care</strong><span>At every step</span></div></div>
-        </div>
-      </div></div>
-    </section>
+    <section class="section faq-section" id="faq"><div class="container faq-layout"><div class="section-heading"><p class="eyebrow dark"><span></span> QUESTIONS</p><h2>Frequently Asked Questions</h2><p>Learn more about our electrical installation, maintenance and repair services.</p></div><div class="accordion" id="faq-list">
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" aria-expanded="false">What installation and upgrade work do you handle?</button></h3><div class="accordion-collapse"><div class="accordion-body">Services include wiring, building panel and circuit-breaker upgrades, lighting, surge protection, EV charging, solar and backup power, and industrial or commercial equipment.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" aria-expanded="false">Do you maintain UPS units and generators?</button></h3><div class="accordion-collapse"><div class="accordion-body">Yes. Maintenance and diagnostics include scheduled inspections, fault finding, system testing and preventative servicing for electrical networks, UPS units and generators.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" aria-expanded="false">Can you help when I have an outage or damaged circuit?</button></h3><div class="accordion-collapse"><div class="accordion-body">Repairs include troubleshooting outages, rewiring damaged circuits and responding to equipment breakdowns.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" aria-expanded="false">Do you work with commercial and industrial equipment?</button></h3><div class="accordion-collapse"><div class="accordion-body">Yes. The service scope includes installation, upgrades, maintenance and diagnostics for commercial and industrial equipment.</div></div></div>
+      <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" aria-expanded="false">How do I request service?</button></h3><div class="accordion-collapse"><div class="accordion-body">Use the request form below to describe the work or issue. Add your contact details so the team can follow up.</div></div></div>
+    </div></div></section>
 
-    <section class="videos-section section-space" id="videos">
-      <div class="container"><div class="mb-4"><p class="eyebrow">ON VIDEO</p><h2>Walk the property before you leave your house.</h2></div>
-        <div class="row g-4" id="videoGrid"></div>
-        <p class="video-note">Sample video cards — replace these with Favorite Realty property walkthroughs.</p>
-      </div>
-    </section>
-
-    <section class="contact-section section-space" id="contact">
-      <div class="container"><div class="row g-5 align-items-center">
-        <div class="col-lg-5 contact-copy"><p class="eyebrow">CONTACT</p><h2>Let's talk about what you're looking for.</h2><p>Share your budget and preferred area with Favorite Realty. Our team will help you explore the options.</p>
-          <div class="contact-actions"><a class="btn btn-primary" href="mailto:hello@example.com"><span>✉</span> Email Favorite Realty</a><a class="phone-link" href="mailto:hello@example.com">hello@example.com</a></div>
-        </div>
-        <div class="col-lg-7"><div class="map-card"><div id="contactMap" class="real-map" aria-label="Map shown for demonstration"><iframe title="Map shown for demonstration" src="https://www.openstreetmap.org/export/embed.html?bbox=3.3500%2C6.5000%2C3.4100%2C6.5500&amp;layer=mapnik&amp;marker=6.5250%2C3.3800" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="office-line"><span class="office-icon">⌖</span><span><strong>Favorite Realty</strong><small>123 Sample Avenue, Sample District · Demo address</small></span></div></div></div>
-      </div></div>
-    </section>
+    <section class="contact-section" id="contact"><div class="container"><div class="contact-heading"><p class="eyebrow"><span></span> REQUEST SERVICE</p><h2>Need Electrical Work or Support?</h2><p>Tell us what you need installed, checked or repaired. Add your preferred contact details and the team can follow up.</p></div><div class="row g-5 contact-grid"><div class="col-lg-5 contact-info"><h3>Services for Your Property or Business</h3><p>Contact W. B Electric &amp; Installation about electrical installation and upgrades, maintenance and diagnostics, or repairs and emergency callouts.</p><div class="contact-line"><span>⌖</span><div><small>SERVICE SCOPE</small><b>Residential, commercial and industrial electrical systems</b></div></div><div class="contact-line"><span>⚡</span><div><small>ALSO COVERING</small><b>UPS, generators, EV charging and solar / backup power</b></div></div></div><div class="col-lg-7"><form class="quote-form" id="quoteForm"><div class="form-title"><b>Request a service</b><small>This form is a page prototype; connect it to the client’s preferred contact channel to receive requests.</small></div><label for="q-name">YOUR NAME</label><input id="q-name" name="name" type="text" placeholder="Your name" required><label for="q-phone">PHONE NUMBER</label><input id="q-phone" name="phone" type="tel" placeholder="Your phone number" required><label for="q-type">SERVICE NEEDED</label><select id="q-type" name="type"><option>Installation &amp; upgrades</option><option>Maintenance &amp; diagnostics</option><option>Repairs &amp; emergency callouts</option><option>Solar / backup power</option><option>Commercial / industrial equipment</option></select><label for="q-msg">DESCRIBE THE WORK (OPTIONAL)</label><textarea id="q-msg" name="message" rows="3" placeholder="Tell us about the work or issue"></textarea><button class="button button-yellow submit-button" type="submit">Submit Request <span class="button-icon">→</span></button><p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p></form></div></div></div></section>
   </main>
 
-  <footer class="site-footer"><div class="container"><div class="row gy-4 pb-5">
-    <div class="col-lg-5 footer-brand"><a class="brand d-inline-flex align-items-center gap-3 text-decoration-none" href="#top"><span class="brand-mark"><img src="assets/favorite-realty-logo.jpg" alt="Favorite Realty logo"></span><span><strong>Favorite Realty</strong><small>BUILT ON TRUST · BACKED BY EXCELLENCE</small></span></a><p>Helping you find your place with confidence.<br>Homes · Land · Rentals</p></div>
-    <div class="col-6 col-lg-3"><p class="footer-label">EXPLORE</p><a href="#listings">Listings</a><a href="#videos">Video walkthroughs</a><a href="#about">About Favorite Realty</a></div>
-    <div class="col-6 col-lg-4"><p class="footer-label">CONTACT</p><a href="mailto:hello@example.com">hello@example.com</a><span>123 Sample Avenue, Sample District</span></div>
-  </div><div class="footer-bottom">© 2026 Favorite Realty. All rights reserved.</div></div></footer>
-
-  <div class="modal fade" id="propertyModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-image"><img id="modalImage" src="" alt=""></div><div class="modal-body"><p class="eyebrow" id="modalStatus"></p><h3 class="serif" id="modalTitle"></h3><p class="modal-location" id="modalLocation"></p><strong class="modal-price" id="modalPrice"></strong><p id="modalDetails" class="mt-3"></p><a id="modalWhatsapp" class="btn btn-primary w-100 mt-2" href="#">Ask about this property on WhatsApp</a></div></div></div></div>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <footer class="site-footer"><div class="container"><div class="row footer-top g-4"><div class="col-md-4"><a class="brand footer-brand" href="#top"><img class="brand-logo" src="assets/wb-electric-installation-horizontal.png" alt="W. B Electric &amp; Installation"></a><p>Electrical installation, maintenance, diagnostics and repairs for homes, businesses and facilities.</p></div><div class="col-6 col-md-2"><h4>SERVICES</h4><a href="#services">Installation &amp; upgrades</a><a href="#services">Maintenance &amp; diagnostics</a><a href="#services">Repairs &amp; callouts</a></div><div class="col-6 col-md-3"><h4>SYSTEMS</h4><a href="#systems">Electrical networks</a><a href="#systems">UPS &amp; generators</a><a href="#systems">Solar &amp; backup power</a><a href="#systems">Commercial &amp; industrial equipment</a></div><div class="col-md-3"><h4>GET IN TOUCH</h4><a href="#contact">Request service</a><a href="#faq">Frequently asked questions</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> W. B Electric &amp; Installation. All rights reserved.</span><span>Electrical services</span></div></div></footer>
+  <a class="mobile-call" href="#contact"><span>⚡</span> Request Electrical Service</a>
   <script src="app.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
