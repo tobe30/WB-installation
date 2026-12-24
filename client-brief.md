@@ -2,19 +2,31 @@
 
 ## Company
 
-Centech Solar Energy
+DX.SOLARWORLD.LTD (BLQST)
 
-## Client supplied copy
+## Description
 
-We sell strong and affordable solar materials, such as solar panels, solar inverters, solar charge controller, solar batteries: dry cell, tubular and lithium ion batteries.
+DEALER AND SUPPLIER OF SOLAR EQUIPMENT
 
-Order from Centech today and get a free gift.
+## Product range
 
-## Contact
+- Solar panels
+- Solar inverters
+- Solar charge controllers
+- Dry cell batteries
+- Tubular batteries
+- Lithium ion batteries
 
-- Location: Ojo, Lagos, Nigeria
-- Email: centechsolarenergy@gmail.com
+## Offer
 
-## Image
+Order from DX.SOLARWORLD.LTD today and get a free gift.
 
-The supplied photo of a man standing beside solar inverters is used in the About section.
+## Contact details currently in the website
+
+- Location shown: Lagos
+- The previous Centech email was removed; no replacement contact email has been supplied.
+
+## Images
+
+- The provided DX.SOLARWORLD.LTD logo is used in the header, footer, and site metadata.
+- A solar inverter and battery installation photo is used in the About section.
