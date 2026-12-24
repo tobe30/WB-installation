@@ -1,25 +1,20 @@
 # Client Website Brief
 
-## Company name
+## Company
 
-W. B electric and installation
+Centech Solar Energy
 
-## Services and wording supplied by the client
+## Client supplied copy
 
-### Discretion. Call service
+We sell strong and affordable solar materials, such as solar panels, solar inverters, solar charge controller, solar batteries: dry cell, tubular and lithium ion batteries.
 
-Installation & upgrades: wiring and building panel and circuit break upgrade lights and surge protection EV charge, solar / backup power and industrial/commercial equipment
+Order from Centech today and get a free gift.
 
-### Maintenance & Diagnostics
+## Contact
 
-Scheduled inspections, fault finding system testing and preventative servicing for electrical networks, UPS units and generators
+- Location: Ojo, Lagos, Nigeria
+- Email: centechsolarenergy@gmail.com
 
-### Repairs & Emergency Callouts
+## Image
 
-Troubleshooting outages rewiring damaged circuits and agents breakdown response
-
-## Notes for the build
-
-- Treat the wording above as client-supplied copy; do not silently rewrite it.
-- Confirm the intended wording of “Discretion. Call service” and “agents breakdown response” before finalizing page copy.
-- No code or website changes requested yet.
+The supplied photo of a man standing beside solar inverters is used in the About section.
